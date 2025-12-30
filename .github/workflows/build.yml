@@ -10,7 +10,7 @@ jobs:
       - name: Install XcodeGen
         run: brew install xcodegen
 
-      - name: Generate Project & Build
+      - name: Generate and Build
         run: |
           xcodegen generate
           xcodebuild archive \
