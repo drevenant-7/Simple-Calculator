@@ -1,0 +1,14 @@
+name: SimpleCalc
+targets:
+  SimpleCalc:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources: [SimpleCalc]
+    info:
+      path: SimpleCalc/Info.plist
+      properties:
+        CFBundlePackageType: APPL
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        UILaunchStoryboardName: LaunchScreen
